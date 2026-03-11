@@ -1,0 +1,19 @@
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe -m pip install -r requirements.txt
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe -m django startproject codeleap .
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe -m pip install django-cors-headers
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py runserver
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py startapp posts
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py check
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py dbshell
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py migrate
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py createsuperuser
+
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py makemigrations posts
+C:\Users\pedro\AppData\Local\Programs\Python\Python311\python.exe manage.py migrate

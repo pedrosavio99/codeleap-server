@@ -1,0 +1,58 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+
+venv/
+env/
+.venv/
+
+# Environment variables
+
+.env
+.env.*
+
+# Django
+
+*.log
+db.sqlite3
+staticfiles/
+media/
+
+# Migrations cache
+
+**/**pycache**/
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Node (caso tenha frontend junto)
+
+node_modules/
+
+# Coverage / testes
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build
+
+build/
+dist/
+
+# PostgreSQL local dumps
+
+*.dump
